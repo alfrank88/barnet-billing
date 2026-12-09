@@ -90,7 +90,7 @@ fi
 
 if [ ! -d "$REPO_DIR" ]; then
     echo "[3/6] Downloading source code..."
-    git clone https://github.com/heruhendri/billing-rtrw.git $REPO_DIR
+    git clone https://github.com/alfrank88/barnet-billing.git $REPO_DIR
     cd $REPO_DIR
 else
     echo "[3/6] Updating source code (git pull)..."
